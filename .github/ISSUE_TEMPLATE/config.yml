@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Maagal docs
+    url: https://maagal.theamarium.com/docs/
+    about: How Maagal works, its ways of working and its settings.
