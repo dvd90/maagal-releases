@@ -1,0 +1,19 @@
+name: Suggest an idea
+description: Something you want Maagal to do, or do better.
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: Issues here are public. Leave out secrets, client code and anything private.
+  - type: textarea
+    id: want
+    attributes:
+      label: What you want
+      description: The outcome you are after, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you
+      description: What you do today without it, and what it costs you.

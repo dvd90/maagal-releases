@@ -1,0 +1,41 @@
+name: Report a bug
+description: Something in Maagal did not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues here are public. Leave out secrets, client code and anything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+      placeholder: "1. Start a task with the tdd way\n2. ..."
+  - type: input
+    id: version
+    attributes:
+      label: Maagal version
+      description: "In Maagal, Feeder settings, Version shows it (for example 0.4.1)."
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: macOS version
+  - type: dropdown
+    id: agents
+    attributes:
+      label: Agents in use
+      multiple: true
+      options: [Claude Code, Codex, Antigravity (agy), Gemini CLI]
+  - type: textarea
+    id: output
+    attributes:
+      label: Output or screenshot
+      description: A task's output, a check log, or a screenshot helps a lot.
